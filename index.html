@@ -1,60 +1,160 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ad Insight Analytics</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <style>
-    body { font-family: Arial, sans-serif; padding: 20px; max-width: 800px; margin: auto; line-height: 1.6; }
-    h1 { color: #0b5ed7; }
-    header, footer { text-align: center; }
-    .features { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    pre { background:#f5f5f5; padding:10px; overflow:auto; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f0f2f5;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #0a66c2, #0055a4);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #0a66c2;
+      margin-top: 0;
+      font-size: 26px;
+    }
+
+    /* Card Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      transform: translateY(-3px);
+    }
+
+    ul {
+      line-height: 1.8;
+      padding-left: 20px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #fff;
+      color: #555;
+      font-size: 14px;
+      margin-top: 40px;
+      border-top: 1px solid #ddd;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e3f1ff;
+      color: #0a66c2;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+    }
   </style>
 </head>
+
 <body>
-  <header>
-    <h1>Ad Insight Analytics</h1>
-    <p><strong>Internal Google Ads performance dashboard</strong> — read-only reporting for team use.</p>
-  </header>
 
-  <section>
-    <h2>Features</h2>
-    <ul>
-      <li>Impressions, Clicks, Cost</li>
-      <li>Conversions, CTR, ROAS</li>
-      <li>Campaign performance (Search)</li>
-      <li>Keyword performance</li>
-      <li>Simple, secure internal access</li>
-    </ul>
-  </section>
+<!-- Hero Section -->
+<div class="hero">
+  <h1>Ad Insight Analytics</h1>
+  <p>Professional internal dashboard for Google Ads performance — delivering accurate, read-only insights for your business team.</p>
+</div>
 
-  <section>
-    <h2>Google Ads API Usage</h2>
-    <p>This tool uses the Google Ads API in <strong>read-only mode</strong> to fetch performance data for internal analysis. It does not create, edit, or modify campaigns, ads, bids, or budgets.</p>
-  </section>
+<!-- Main Container -->
+<div class="container">
 
-  <section>
-    <h2>Technical Overview</h2>
-    <div class="features">
-      <div>
-        <h3>Backend</h3>
-        <p>Server-side OAuth2, fetches GAQL reports from Google Ads API, stores temporarily, serves dashboard data.</p>
-      </div>
-      <div>
-        <h3>Frontend</h3>
-        <p>Dashboard UI showing tables and charts for metrics and keyword/campaign breakdowns.</p>
-      </div>
+  <h2>✨ Key Features</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>📊 Performance Metrics</h3>
+      <ul>
+        <li>Impressions & Clicks</li>
+        <li>Cost & Conversions</li>
+        <li>CTR & ROAS</li>
+        <li>Search Campaign Stats</li>
+      </ul>
     </div>
-  </section>
 
-  <section>
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:icsurendars@gmail.com">icsurendars@gmail.com</a></p>
-  </section>
+    <div class="card">
+      <h3>🔎 Keyword Analytics</h3>
+      <p>Deep insights into keyword-level performance with click-through, conversions, and cost data.</p>
+    </div>
 
-  <footer>
-    <p>Internal use only — Ad Insight Analytics</p>
-  </footer>
+    <div class="card">
+      <h3>🔒 Secure Read-Only System</h3>
+      <p>The tool uses the Google Ads API strictly for reporting. No ads, bids, or budgets are ever modified.</p>
+    </div>
+  </div>
+
+  <h2>🧠 Technical Architecture</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>⚙️ Backend</h3>
+      <p>Secure server-side OAuth2 enables authenticated API calls using GAQL queries and structured data responses.</p>
+    </div>
+
+    <div class="card">
+      <h3>💻 Frontend</h3>
+      <p>Dashboard UI displays charts, tables, segmentation, and summaries for internal decision-making.</p>
+    </div>
+
+    <div class="card">
+      <h3>🔐 Data Privacy</h3>
+      <p>Internal employees only. No third-party data sharing. Compliance with Google Ads API policies.</p>
+    </div>
+  </div>
+
+  <h2>📩 Contact</h2>
+  <p>Email: <strong>icsurendars@gmail.com</strong></p>
+</div>
+
+<footer>
+  © 2025 Ad Insight Analytics — Internal Use Only
+</footer>
+
 </body>
 </html>
