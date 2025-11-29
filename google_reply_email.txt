@@ -1,0 +1,22 @@
+Subject: Clarification for Google Ads API Application
+
+Dear Google Ads API Compliance Team,
+
+Thank you for reviewing my application.
+
+I would like to clarify that my tool, Ad Insight Analytics, is fully designed and ready for production.
+It is a read-only internal reporting dashboard for impressions, clicks, cost, CTR, ROAS, conversions, keyword performance, and campaign performance.
+
+I have attached a design document that includes the system architecture, OAuth2 flow, GAQL queries, reporting features, and compliance details.
+
+The tool will be used only by internal employees, and it does not modify or optimize campaigns.
+
+Our website is available at:
+https://surendar-ai.github.io/ad-dashboard
+
+I kindly request reconsideration of my API token application.
+
+Thank you,
+Surendar
+Email: icsurendars@gmail.com
+MCC ID: 6642632184

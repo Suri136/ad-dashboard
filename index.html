@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Ad Insight Analytics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 800px; margin: auto; line-height: 1.6; }
+    h1 { color: #0b5ed7; }
+    header, footer { text-align: center; }
+    .features { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    pre { background:#f5f5f5; padding:10px; overflow:auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ad Insight Analytics</h1>
+    <p><strong>Internal Google Ads performance dashboard</strong> — read-only reporting for team use.</p>
+  </header>
+
+  <section>
+    <h2>Features</h2>
+    <ul>
+      <li>Impressions, Clicks, Cost</li>
+      <li>Conversions, CTR, ROAS</li>
+      <li>Campaign performance (Search)</li>
+      <li>Keyword performance</li>
+      <li>Simple, secure internal access</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Google Ads API Usage</h2>
+    <p>This tool uses the Google Ads API in <strong>read-only mode</strong> to fetch performance data for internal analysis. It does not create, edit, or modify campaigns, ads, bids, or budgets.</p>
+  </section>
+
+  <section>
+    <h2>Technical Overview</h2>
+    <div class="features">
+      <div>
+        <h3>Backend</h3>
+        <p>Server-side OAuth2, fetches GAQL reports from Google Ads API, stores temporarily, serves dashboard data.</p>
+      </div>
+      <div>
+        <h3>Frontend</h3>
+        <p>Dashboard UI showing tables and charts for metrics and keyword/campaign breakdowns.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:icsurendars@gmail.com">icsurendars@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>Internal use only — Ad Insight Analytics</p>
+  </footer>
+</body>
+</html>
